@@ -1,0 +1,83 @@
+{
+  "Version": 1,
+  "DrawableInfo": {
+    "global": [
+      {
+        "Type": "osu.Game.Skinning.SkinnableSprite, osu.Game",
+        "Position": {
+          "x": 132,
+          "y": -59
+        },
+        "Scale": {
+          "x": 0.63,
+          "y": 0.63
+        },
+        "Anchor": 12,
+        "Origin": 20,
+        "UsesFixedAnchor": true,
+        "Settings": {
+          "sprite_name": "shinku-back.png",
+          "opacity": 1
+        },
+        "Children": []
+      },
+      {
+        "Type": "osu.Game.Skinning.SkinnableSprite, osu.Game",
+        "Position": {
+          "x": 370,
+          "y": -62
+        },
+        "Scale": {
+          "x": 0.63,
+          "y": 0.63
+        },
+        "Anchor": 12,
+        "Origin": 20,
+        "UsesFixedAnchor": true,
+        "Settings": {
+          "sprite_name": "shinku-mods.png",
+          "opacity": 1
+        },
+        "Children": []
+      },
+      {
+        "Type": "osu.Game.Skinning.SkinnableSprite, osu.Game",
+        "Position": {
+          "x": 493,
+          "y": -62
+        },
+        "Scale": {
+          "x": 0.63,
+          "y": 0.63
+        },
+        "Anchor": 12,
+        "Origin": 20,
+        "UsesFixedAnchor": true,
+        "Settings": {
+          "sprite_name": "shinku-random.png",
+          "opacity": 1
+        },
+        "Children": []
+      },
+      {
+        "Type": "osu.Game.Skinning.SkinnableSprite, osu.Game",
+        "Position": {
+          "x": 616,
+          "y": -62
+        },
+        "Scale": {
+          "x": 0.63,
+          "y": 0.63
+        },
+        "Anchor": 12,
+        "Origin": 20,
+        "UsesFixedAnchor": true,
+        "Settings": {
+          "sprite_name": "shinku-options.png",
+          "opacity": 1
+        },
+        "Children": []
+      }
+    ]
+  }
+}

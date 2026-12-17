@@ -1,8 +1,12 @@
 # 真红osu皮肤
 
+**皮肤作者 [Poacr](https://github.com/Poacr)**
+
 二阶堂真红主题的 osu! 四模式皮肤。标准模式保留清晰的白圈和圈内序号，选歌页用不同姿势的 Q 版真红抱住按键。
 
 **[下载 lazer 版](https://github.com/Poacr/shinku-osu/releases/latest/download/shinku-osu-lazer.osk)**　·　**[下载 stable 版](https://github.com/Poacr/shinku-osu/releases/latest/download/shinku-osu-stable.osk)**　·　[全部版本](https://github.com/Poacr/shinku-osu/releases)
+
+> **署名更正**　v1.0.0 和 v1.1.0 的 lazer、stable 下载包中，`skin.ini` 把作者误写为 `Shinku`。皮肤作者为 [Poacr](https://github.com/Poacr)，[当前配置](config/skin.ini)已更正。历史下载包保持原样。
 
 打开正在使用的客户端，把对应的 `.osk` 拖入窗口，在设置里选择 **真红osu皮肤**。两个版本选一个即可，无需解压。下图均由包内实际贴图合成。
 
